@@ -49,3 +49,7 @@ Terran Brood War campaign, mission 7 "Patriot's Blood". There is a dialog differ
 4 button action limit on N64 (assigned to yellow "C" buttons). Meaning that a unit can only have 4 functions un addition to attack move, "Move" is always one + 3 other abilities.
 
 No kill counter for N64 units.
+
+Intro movie of the N64 is a shortened, low res version of the PC version
+
+No FMV/cinematics for the N64 version. In their place, there are still images with dialog from the PC version cinematics.

@@ -1,6 +1,9 @@
-REFERENCE: https://archive.rpgclassics.com/subsites/starcraft/differences.shtml 
+REFERENCES:
+https://archive.rpgclassics.com/subsites/starcraft/differences.shtml 
+https://starcraft.fandom.com/wiki/StarCraft_64
+Own observations between StarCraft 64 (PAL) + Expansion pack and StarCraft: Brood War [PC/Mac]
 
-Much harder to micro manage units with an N64 controller over PC's KB+mouse
+Much harder to micro manage units with an N64 controller over PC's keyboard & mouse
 
 N64 version not played or recognised professionally.
 
@@ -53,3 +56,6 @@ No kill counter for N64 units.
 Intro movie of the N64 is a shortened, low res version of the PC version
 
 No FMV/cinematics for the N64 version. In their place, there are still images with dialog from the PC version cinematics.
+
+Some of the character dialog has been toned down for younger audiences. For example, the dialog at the end of mission C01M02: "The Backwater station"
+"Guess you wouldn't be a Confederate if you weren't a complete pain in the ass", becomes "Guess you wouldn't be a Confederate if you weren't a complete pain in the _rump_"

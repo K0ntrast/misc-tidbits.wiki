@@ -59,3 +59,5 @@ No FMV/cinematics for the N64 version. In their place, there are still images wi
 
 Some of the character dialog has been toned down for younger audiences. For example, the dialog at the end of mission C01M02: "The Backwater station"
 "Guess you wouldn't be a Confederate if you weren't a complete pain in the ass", becomes "Guess you wouldn't be a Confederate if you weren't a complete pain in the _rump_"
+
+Parasite infected units have green portrait frame. Blind units have red portrait frame.
